@@ -1,1 +1,0 @@
-# Inspecting `rushing.json`
