@@ -6,6 +6,10 @@ Since there were no large requirements for the web page, I decided not to use a 
 
 If I was to use a front-end framework, I would have used `vue`.
 
+#### Tailwind CSS
+
+Used an atomic CSS framework to make reduce the need to create custom css
+
 ### Back-End
 
 #### Express.JS
